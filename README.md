@@ -1,4 +1,4 @@
-# Estudios de vivienda: Argentina (2905 estudios abiertos de Aptología)
+# Estudios de vivienda: Argentina (2906 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/
 
@@ -451,6 +451,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Caba (Argentina) vs Santo Tirso (Portugal): Santo Tirso (Portugal) es 2,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-buenos-aires-ar-vs-santo-tirso-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-buenos-aires-ar-vs-santo-tirso-pt> |
 | [Venta en Caba (Argentina) vs Surrey (Canadá): Surrey (Canadá) es 4,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-buenos-aires-ar-vs-surrey-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-buenos-aires-ar-vs-surrey-ca> |
 | [Venta en Caba (Argentina) vs São Bernardo do Campo (Brasil): Caba (Argentina) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-buenos-aires-ar-vs-sao-bernardo-do-campo-br.html) | <https://www.aptologia.com/estudios/comparar-venta-buenos-aires-ar-vs-sao-bernardo-do-campo-br> |
+| [Venta en Caba (Argentina) vs São José (Brasil): Caba (Argentina) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-buenos-aires-ar-vs-sao-jose-br.html) | <https://www.aptologia.com/estudios/comparar-venta-buenos-aires-ar-vs-sao-jose-br> |
 | [Venta en Caba (Argentina) vs Tomar (Portugal): Tomar (Portugal) es 1,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-buenos-aires-ar-vs-tomar-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-buenos-aires-ar-vs-tomar-pt> |
 | [Venta en Caba (Argentina) vs Tours (Francia): Tours (Francia) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-buenos-aires-ar-vs-tours-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-buenos-aires-ar-vs-tours-fr> |
 | [Venta en Caba (Argentina) vs Valeria del Mar (Argentina): Caba (Argentina) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-buenos-aires-vs-valeria-del-mar.html) | <https://www.aptologia.com/estudios/comparar-venta-buenos-aires-vs-valeria-del-mar> |
