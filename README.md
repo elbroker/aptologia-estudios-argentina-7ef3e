@@ -1,4 +1,4 @@
-# Estudios de vivienda: Argentina (5725 estudios abiertos de Aptología)
+# Estudios de vivienda: Argentina (5726 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/
 
@@ -4505,6 +4505,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Mendoza (Argentina) vs San Rafael (Argentina): San Rafael (Argentina) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-mendoza-vs-san-rafael.html) | <https://www.aptologia.com/estudios/comparar-venta-mendoza-vs-san-rafael> |
 | [Venta en Mendoza (Argentina) vs Santa Fe (Argentina): Mendoza (Argentina) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-mendoza-vs-santa-fe.html) | <https://www.aptologia.com/estudios/comparar-venta-mendoza-vs-santa-fe> |
 | [Venta en Mendoza (Argentina) vs Santo André (Brasil): Mendoza (Argentina) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-mendoza-ar-vs-santo-andre-br.html) | <https://www.aptologia.com/estudios/comparar-venta-mendoza-ar-vs-santo-andre-br> |
+| [Venta en Mendoza (Argentina) vs Santo Domingo (República Dominicana): Santo Domingo (República Dominicana) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-mendoza-ar-vs-santo-domingo-do.html) | <https://www.aptologia.com/estudios/comparar-venta-mendoza-ar-vs-santo-domingo-do> |
 | [Venta en Mendoza (Argentina) vs Santo Tirso (Portugal): Santo Tirso (Portugal) es 3,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-mendoza-ar-vs-santo-tirso-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-mendoza-ar-vs-santo-tirso-pt> |
 | [Venta en Mendoza (Argentina) vs Santos (Brasil): Santos (Brasil) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-mendoza-ar-vs-santos-br.html) | <https://www.aptologia.com/estudios/comparar-venta-mendoza-ar-vs-santos-br> |
 | [Venta en Mendoza (Argentina) vs Sesimbra (Portugal): Sesimbra (Portugal) es 4,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-mendoza-ar-vs-sesimbra-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-mendoza-ar-vs-sesimbra-pt> |
