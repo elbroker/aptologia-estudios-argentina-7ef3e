@@ -1,4 +1,4 @@
-# Estudios de vivienda: Argentina (5728 estudios abiertos de Aptología)
+# Estudios de vivienda: Argentina (5729 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/
 
@@ -3070,6 +3070,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Guaymallén (Argentina) vs Passo Fundo (Brasil): Passo Fundo (Brasil) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-guaymallen-ar-vs-passo-fundo-br.html) | <https://www.aptologia.com/estudios/comparar-venta-guaymallen-ar-vs-passo-fundo-br> |
 | [Venta en Guaymallén (Argentina) vs Pau (Francia): Pau (Francia) es 2,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-guaymallen-ar-vs-pau-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-guaymallen-ar-vs-pau-fr> |
 | [Venta en Guaymallén (Argentina) vs Paços de Ferreira (Portugal): Paços de Ferreira (Portugal) es 3,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-guaymallen-ar-vs-pacos-de-ferreira-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-guaymallen-ar-vs-pacos-de-ferreira-pt> |
+| [Venta en Guaymallén (Argentina) vs Perpignan (Francia): Perpignan (Francia) es 2,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-guaymallen-ar-vs-perpignan-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-guaymallen-ar-vs-perpignan-fr> |
 | [Venta en Guaymallén (Argentina) vs Pombal (Portugal): Pombal (Portugal) es 3,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-guaymallen-ar-vs-pombal-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-guaymallen-ar-vs-pombal-pt> |
 | [Venta en Guaymallén (Argentina) vs Ponta Delgada (Portugal): Ponta Delgada (Portugal) es 5,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-guaymallen-ar-vs-ponta-delgada-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-guaymallen-ar-vs-ponta-delgada-pt> |
 | [Venta en Guaymallén (Argentina) vs Pouso Alegre (Brasil): Pouso Alegre (Brasil) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-guaymallen-ar-vs-pouso-alegre-br.html) | <https://www.aptologia.com/estudios/comparar-venta-guaymallen-ar-vs-pouso-alegre-br> |
