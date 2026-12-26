@@ -1,4 +1,4 @@
-# Estudios de vivienda: Argentina (4532 estudios abiertos de Aptología)
+# Estudios de vivienda: Argentina (4533 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/
 
@@ -730,6 +730,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Calamuchita (Argentina) vs Fundão (Portugal): Calamuchita (Argentina) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-calamuchita-ar-vs-fundao-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-calamuchita-ar-vs-fundao-pt> |
 | [Venta en Calamuchita (Argentina) vs Grândola (Portugal): Grândola (Portugal) es 8,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-calamuchita-ar-vs-grandola-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-calamuchita-ar-vs-grandola-pt> |
 | [Venta en Calamuchita (Argentina) vs Guimarães (Portugal): Guimarães (Portugal) es 3,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-calamuchita-ar-vs-guimaraes-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-calamuchita-ar-vs-guimaraes-pt> |
+| [Venta en Calamuchita (Argentina) vs Hortolândia (Brasil): Calamuchita (Argentina) es 1,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-calamuchita-ar-vs-hortolandia-br.html) | <https://www.aptologia.com/estudios/comparar-venta-calamuchita-ar-vs-hortolandia-br> |
 | [Venta en Calamuchita (Argentina) vs Hyères (Francia): Hyères (Francia) es 2,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-calamuchita-ar-vs-hyeres-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-calamuchita-ar-vs-hyeres-fr> |
 | [Venta en Calamuchita (Argentina) vs Ituzaingó (Argentina): Ituzaingó (Argentina) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-calamuchita-vs-ituzaingo.html) | <https://www.aptologia.com/estudios/comparar-venta-calamuchita-vs-ituzaingo> |
 | [Venta en Calamuchita (Argentina) vs Jaén (España): Jaén (España) es 1,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-7ef3e/comparar-venta-calamuchita-ar-vs-jaen-es.html) | <https://www.aptologia.com/estudios/comparar-venta-calamuchita-ar-vs-jaen-es> |
